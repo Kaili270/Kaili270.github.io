@@ -1,230 +1,389 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kai Li - Geodynamic Modeling Researcher</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <style>
-        /* General Styles */
-        body {
-            font-family: 'Georgia', serif;
-            margin: 0;
-            padding: 0;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 30px;
-            background: #f4f4f4;
-            border-bottom: 1px solid #ccc;
-            position: fixed;
-            width: 100%;
-            z-index: 1000;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #7b4b3a;
-            margin: 0 15px;
-            font-size: 1rem;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        .hero {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            background: linear-gradient(to bottom, #fdf6eb 50%, #4F6456 50%);
-            text-align: center;
-            position: relative;
-        }
-
-        .hero h1 {
-            font-size: 3rem;
-            color: #7b4b3a;
-            margin-bottom: 0px;
-            margin-left: 700px; /* Maintain specified position */
-        }
-
-        .hero h1:nth-of-type(2) {
-            font-size: 2em;
-            color: white;
-            margin-top: 70px;
-            margin-left: 800px; /* Maintain specified position */
-        }
-
-        .hero p {
-            font-size: 2rem;
-            color: #333;
-            margin-top: 0;
-            margin-left: 800px; /* Maintain specified position */
-        }
-
-        .hero img {
-            position: absolute;
-            left: 440px;
-            top: 200px;
-            width: 370px;
-            height: auto;
-            border-radius: 10px;
-            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
-        }
-
-        .description {
-            color: white;
-            background-color: #4F6456;
-            padding: 20px;
-            text-align: left;
-            max-width: 1500px;
-            margin: 20px auto;
-            border-radius: 5px;
-        }
-
-        footer {
-            background: #333;
-            color: #fff;
-            text-align: center;
-            padding: 10px 0;
-        }
-
-        /* New Style for Email and Google Scholar Links */
-        .contact-info {
-            position: fixed;
-            bottom: 10px;
-            right: 50px;
-            font-size: 1pt;
-            text-align: right;
-            color: #333;
-        }
-          .contact-info p:first-of-type {
-        margin-left: 500px; /* Move 20px to the left */
-    }
-        .contact-info a {
-            color: #ADD8E6;
-            text-decoration: none;
-        }
-
-        .contact-info a:hover {
-            text-decoration: underline;
-        }
-	.education {
-            position: fixed;
-            bottom: 50px;
-            left:210px;
-            font-size: 1.8rem; /* Font size as requested */
-            color: white; /* Font color as requested */
-            text-align: left;
-        }
-	/* Responsive Styles */
-        @media (max-width: 1024px) {
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-            .hero h1:nth-of-type(2) {
-                font-size: 1.8rem;
-            }
-            .hero p {
-                font-size: 1.3rem;
-            }
-            .hero img {
-                width: 300px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-                text-align: center;
-            }
-            .hero h1:nth-of-type(2) {
-                font-size: 1.5rem;
-                margin-top: 10px;
-            }
-            .hero p {
-                font-size: 1rem;
-                text-align: center;
-            }
-            .hero img {
-                width: 250px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .hero {
-                text-align: center;
-                padding: 10px;
-            }
-            .hero h1 {
-                font-size: 1.5rem;
-            }
-            .hero h1:nth-of-type(2) {
-                font-size: 1.2rem;
-                margin-top: 5px;
-            }
-            .hero p {
-                font-size: 0.9rem;
-            }
-            .hero img {
-                width: 200px;
-                margin-top: 10px;
-            }
-
-            nav {
-                flex-direction: column;
-                padding: 10px;
-            }
-
-            nav a {
-                margin: 5px 0;
-                font-size: 0.9rem;
-            }
-        }
-    </style>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kai Li, geodynamicist</title>
+<meta name="claude:search" content="Personal academic website of Dr Kai Li, geodynamicist at the University of Sydney. The dark first screen is a film of his numerical model, which visitors drag through 75 million years from mountain belt to ocean basin. Below are a rotating globe of study areas, research, papers, and a career drawn as a stratigraphic column with the youngest layer on top.">
+<meta name="site-build" content="11">
+<meta name="description" content="Kai Li is a postdoctoral research associate at the University of Sydney. He models how mountain belts, rifts and landscapes evolve, and links those models to thermochronology data.">
+<style id="theme">
+:root{color-scheme:light;
+--ink:#0a151b;
+--crust:#f3efe6;
+--mantle:#1c4b5e;
+--ember:#ff7a3c;
+--rust:#a63a14;
+--sand:#132c37}
+</style>
+<style>
+:root{--pad:clamp(16px,4vw,56px);--deep:#0a151b}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2C60-2C7F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--crust);color:var(--ink);font:17px/1.55 Archivo,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h2{font-size:clamp(34px,5vw,60px);line-height:1;font-weight:700;font-stretch:80%;letter-spacing:-.01em}
+h3{font-size:clamp(22px,2.2vw,28px);line-height:1.15;font-weight:700;font-stretch:88%}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.in{max-width:1360px;margin:auto;padding-inline:var(--pad)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-    <nav>
-        <div>
-            <a href="#">Home</a>
-            <a href="#">Research</a>
-            <a href="#">Publications</a>
-            <a href="#">Media</a>
-            <a href="#">Blog</a>
-            <a href="#">Contact</a>
-        </div>
-    </nav>
 
-    <header class="hero">
-        <h1>Kai Li</h1>
-        <h1>Geodynamic Modelling | Rift Evolution | Orogenic Inheritance | Surface Process</h1>
-        <p>GFZ-Potsdam, Free University of Berlin</p>
-        <img src="images/kaili.jpg" alt="Kai Li">
-    </header>
+<!-- ============ HERO: the model film, dragged through time ============ -->
+<style>
+#hero{background:var(--deep);color:var(--crust);overflow:hidden;padding-bottom:32px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px;padding-block:14px}
+.top a{text-decoration:none;padding-block:10px;display:inline-block}.top a:hover{text-decoration:underline}
+.top .me{font-weight:700}.top nav{display:flex;gap:clamp(16px,2.4vw,32px)}
+#hero h1{margin-top:clamp(4px,1.6vh,20px);font-size:min(6.8vw,104px);line-height:.98;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+#hero h1 .m{display:none}
+#mv{display:block;width:100%;aspect-ratio:2576/714;object-fit:cover;margin-top:clamp(12px,2.4vh,34px);cursor:ew-resize;touch-action:pan-y}
+.ctrl{position:relative;margin-top:-1.2vw}
+#cap[hidden]{display:none}#age{margin-left:auto}
+.now{display:flex;justify-content:space-between;align-items:end;gap:24px}
+#cap{font-size:clamp(17px,1.7vw,22px);line-height:1.35;font-weight:500;max-width:36em;min-height:2.7em;display:flex;align-items:end;text-wrap:balance}
+#age{flex:none;font-size:clamp(30px,4.6vw,64px);line-height:.95;font-weight:800;font-stretch:75%;font-variant-numeric:tabular-nums}
+#t{appearance:none;-webkit-appearance:none;display:block;width:100%;height:44px;margin:6px 0 0;background:none;cursor:ew-resize}
+#t::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--ember) var(--p,40%),#5d6f77 var(--p,40%))}
+#t::-moz-range-track{height:2px;background:#5d6f77}#t::-moz-range-progress{height:2px;background:var(--ember)}
+#t::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border:0;border-radius:50%;background:var(--ember)}
+#t::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:var(--ember)}
+#stg{position:relative;height:44px;margin-inline:11px}
+#stg button{position:absolute;left:var(--x);transform:translateX(-50%);font:500 15px/1.2 Archivo,sans-serif;color:#b9c5c8;background:none;border:0;min-height:44px;padding:0;cursor:pointer;white-space:nowrap}
+#stg button:first-child{transform:none;margin-left:-11px}
+#stg button:hover,#stg button[aria-pressed=true]{color:var(--crust)}#stg button[aria-pressed=true]{font-weight:800}
+.key{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:20px;padding-top:18px;border-top:1px solid #26373f;font-size:14px;color:#c9d3d4}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;background:var(--k);vertical-align:-1px}
+.src{margin-top:12px;font-size:14px;color:#a9b7ba}
+@media(max-width:700px){
+ #hero h1{font-size:10.2vw}#hero h1 .d{display:none}#hero h1 .m{display:inline}
+ #mv{aspect-ratio:1290/714}#cap{min-height:4.05em}.top{font-size:16px}#stg button{font-size:14px}.ctrl{margin-top:0}
+}
+</style>
+<section id="hero" aria-label="Numerical model of a mountain belt that becomes an ocean basin">
+  <div class="in top"><a class="me" href="#about">Kai Li</a>
+    <nav><a href="#about">Research</a><a href="#papers">Publications</a><a href="#column">Bio</a><a href="#contact">Contact</a></nav></div>
+  <div class="in"><h1>How mountain<br class="m"> belts <br class="d">become <br class="m">ocean basins</h1></div>
+  <video id="mv" muted="" playsinline="" preload="auto" poster="images/model-poster.jpg" src="model.mp4" aria-label="Surface relief above a cross-section of crust and mantle. The model shortens for 30 million years, then stretches until the continent breaks."></video>
+  <div class="in ctrl">
+    <div class="now"><p id="cap" aria-live="polite" hidden=""></p><p id="age">30 Myr</p></div>
+    <input id="t" type="range" min="0" max="75" step="0.5" value="29.5" aria-label="Model time in million years">
+    <div id="stg"><button data-cap="" data-t="0" style="--x:0%">Continent</button><button data-cap="" data-t="25" style="--x:33.3%">Orogeny</button><button data-cap="" data-t="45" style="--x:60%">Rifting</button><button data-cap="" data-t="69" style="--x:92%">Breakup</button></div>
+    <p class="key"><span><i style="--k:#f3ebdd"></i>Upper crust</span><span><i style="--k:#7d706b"></i>Lower crust</span><span><i style="--k:#2b6377"></i>Mantle lithosphere</span><span><i style="--k:#ff7a3c"></i>Asthenosphere</span><span></span><span><i style="--k:#c3d3d1;height:2px;width:20px;border-radius:0;vertical-align:4px"></i>200, 400, 600, 800 and 1300 °C</span></p>
+    <p class="src"><br></p>
+  </div>
+</section>
 
-    <!-- Contact Info Section -->
-    <div class="contact-info">
-        <p>Email: <a href="mailto:kaili@gfz-potsdam.de">kaili@gfz-potsdam.de</a></p>
-        <p>Google Scholar: <a href="https://scholar.google.com/citations?user=Fmo5AlAAAAAJ&hl=en&oi=sra" target="_blank">View Profile</a></p>
+<!-- ============ ABOUT ============ -->
+<style>
+#about{padding-block:clamp(56px,8vw,112px)}
+#about .in{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+#about .big{font-size:clamp(24px,3vw,40px);line-height:1.22;font-weight:500;font-stretch:92%;max-width:24em;text-wrap:pretty}
+#about .sub{margin-top:24px;max-width:38em}
+#about img{width:min(224px,60vw);height:auto;display:block}
+.go{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:16px;font-weight:600}.go a{padding-block:10px}
+@media(min-width:860px){#about .in{grid-template-columns:minmax(0,1fr) 224px;gap:72px}}
+</style>
+<section id="about"><div class="in">
+  <div>
+    <p class="big">I’m Kai Li, a Postdoctoral Research Associate in the School of Geosciences at the University of Sydney.</p>
+    <p class="sub">I am a geodynamicist specialising in tectonics and surface processes. My research involves numerical modelling of the Wilson Cycle using ASPECT and FastScape, exploring the evolution of continental lithosphere from mountain building to rifting. <br>I am a member of the Quantitative Earth Systems (QuESt) Lab, where my research focuses on developing workflows and tools to extract geological datasets, such as low-temperature thermochronology and geochronology data, from EarthBank and integrate them into geodynamic modelling frameworks.</p>
+    <p class="go"><a href="https://scholar.google.com/citations?user=Fmo5AlAAAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.linkedin.com/in/kai-li-399309215/">LinkedIn</a><a href="https://orcid.org/0009-0004-7490-1394">ORCID</a><a href="https://profiles.sydney.edu.au/k.li">University profile</a><a href="https://blogs.egu.eu/divisions/gd/2025/10/15/from-mountains-to-oceans-kai-li/">My EGU blog post&nbsp;</a></p>
+  </div>
+  <img src="images/portrait-1798045820722.jpg" width="2600" height="3640" alt="Portrait of Kai Li">
+</div></section>
+
+<!-- ============ RESEARCH REGIONS: rotating globe ============ -->
+<style>
+#where{padding-block:0 clamp(56px,8vw,112px);overflow-x:clip}
+#where .in{display:grid;gap:40px clamp(32px,6vw,96px);grid-template-columns:minmax(0,1fr);align-items:center}
+#where .lead{margin-top:16px;max-width:30em}
+#places{margin-top:28px;border-top:3px solid var(--ink)}
+#places li{border-bottom:1px solid #b9bec1}
+#places [data-at]{display:block;padding:11px 0;font-size:clamp(20px,2vw,26px);line-height:1.2;font-weight:650;font-stretch:88%;cursor:pointer}
+#places [data-at]::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:14px;background:var(--ember);vertical-align:.08em}
+#places [data-at]:hover,#places [aria-current]{color:var(--rust)}
+#globe{position:relative;width:100%;max-width:680px;aspect-ratio:1;margin:auto;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}#globe:active{cursor:grabbing}#globe[hidden]{display:none}
+#globe canvas{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 26px 34px rgba(10,21,27,.28))}
+.pin{position:absolute;left:0;top:0;width:0;height:0;color:#fff;pointer-events:none;opacity:0}
+.pin i{position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--ember)}
+.pin i:first-child{animation:ring 2.2s ease-out infinite;animation-delay:var(--d)}
+.pin i:nth-child(2){box-shadow:0 0 0 2px #fff,0 0 14px 3px var(--ember);animation:blink 2.2s ease-in-out infinite;animation-delay:var(--d)}
+.pin b{position:absolute;left:16px;top:0;transform:translateY(-50%);white-space:nowrap;font-size:15px;line-height:1.2;font-weight:700;text-shadow:0 0 3px #0a151b,0 0 8px #0a151b,0 1px 2px #0a151b;transition:opacity .3s}
+.pin.left b{left:auto;right:16px}.pin.far b{opacity:0}.pin.on b{font-size:18px}
+@keyframes ring{0%{transform:scale(1);opacity:.85}80%,100%{transform:scale(4.6);opacity:0}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+@media(min-width:900px){#where .in{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}}
+@media(max-width:600px){.pin b{font-size:13px;left:13px}.pin.left b{right:13px}.pin.on b{font-size:15px}}
+</style>
+<section id="where"><div class="in">
+  <div>
+    <h2>Research regions and interests</h2>
+    <p class="lead">My current research focuses on continental rifting and the evolution of rifted margins worldwide. The map highlights the geographical regions of my research. Beyond rifting, I am also interested in subduction dynamics, mantle convection, fault dynamics, and the interactions between tectonics and surface processes.</p>
+    <ul id="places">
+      <li><span role="button" tabindex="0" data-at="19.5, 119.1">South China Sea</span></li>
+      <li><span role="button" tabindex="0" data-at="28.5, 85">Himalaya</span></li>
+      <li><span role="button" tabindex="0" data-at="20, 38.5">Red Sea</span></li>
+      <li><span role="button" tabindex="0" data-at="39.2, 4.9" data-side="left">Gulf of Lion</span></li>
+      <li><span role="button" tabindex="0" data-at="37.6, 26.7">Aegean</span></li>
+      <li><span role="button" tabindex="0" data-at="67.8, 8.5">Mid-Norway</span></li>
+      <li><span role="button" tabindex="0" data-at="-14.2, -36.5" data-side="left">South Atlantic, Brazil</span></li>
+      <li><span role="button" tabindex="0" data-at="-19.1, 10.7">South Atlantic, Namibia</span></li>
+    </ul>
+  </div>
+  <div id="globe" role="img" aria-label="Rotating globe with blinking dots on eight research areas"><canvas></canvas></div>
+</div></section>
+
+<!-- ============ INHERITANCE ============ -->
+<style>
+/* the three research topics share one layout: title, figure or animation, text, link to the paper */
+.topic{padding-bottom:clamp(56px,6.5vw,92px)}
+.topic>.in::before{content:"";display:block;border-top:3px solid var(--ink);margin-bottom:clamp(24px,2.6vw,36px)}
+.topic h2{font-size:clamp(30px,3.7vw,48px);line-height:1.06;max-width:24em;text-wrap:balance}
+.topic h2+*{margin-top:clamp(24px,3vw,40px)}
+.topic .txt{margin-top:clamp(24px,2.6vw,36px);max-width:44em;color:#33454d}
+.topic .more{margin-top:24px;font-weight:600}
+/* his Tectonics figure: three blocks, and what each kind of inheritance controls */
+.evo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}
+.evo h3{font-size:18px;line-height:1.3}.evo p{margin:0}.evo figure{margin:0;position:relative}.evo img{display:block;width:100%;height:auto}
+.evo figure svg,.pic svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.evo text,.secs text{font-family:inherit;font-weight:600;fill:#f3efe6}.evo text{font-size:36px}.evo text.k,.secs text.k{fill:#1b130d}
+.evo figure .ar{stroke:#8fd0e6;stroke-width:5}.evo figure path:not(.ar),.secs path{fill:none;stroke:#f3efe6;stroke-width:2.5}
+.stage,.how{grid-column:1/-1}.stage{padding-top:20px}.stage h3{margin-bottom:10px}
+.how{display:flex;flex-wrap:wrap;gap:4px 28px}.how span,.inf li{position:relative;padding-left:26px;line-height:1.35;color:#43555d}
+.how span::before,.inf li::before{content:"";position:absolute;left:5px;top:.42em;width:8px;height:8px;border-radius:50%;border:1.5px solid #6d8087}
+.how .hi,.inf .hi{color:var(--ink);font-weight:700}.how .hi::before,.inf .hi::before{left:0;top:.1em;width:18px;height:18px;border:0;background:var(--ember)}
+.inf ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}.inf>b{display:block;margin-bottom:8px;color:#43555d;font-weight:500}
+.top2{display:grid;gap:12px;align-content:start}.top2 p{margin-top:4px;color:#43555d;font-size:16px;line-height:1.4}
+.env{width:min(100%,168px);height:auto;overflow:visible}.evo .env text{font-size:46px;font-weight:500;fill:#43555d}.env path{fill:none;stroke-width:6}.env .g{fill:#b4c3c6;stroke:none}.env .d{stroke:var(--ember);stroke-width:9;stroke-dasharray:22 12}.env .l{stroke:#0a151b;stroke-width:5}.env .ax{stroke:#6d8087;stroke-width:4}
+.stage figure{max-width:640px}
+@media(min-width:1080px){
+ .evo{grid-template-columns:minmax(0,1.95fr) minmax(0,1fr) minmax(0,1fr);gap:14px 36px}.stage,.how{grid-column:auto}.stage{padding-top:0}.how{align-self:end}
+ .evo text{font-size:30px}.inf>b{display:none}.inf{align-self:center;padding-top:28px}.stage h3{margin-bottom:6px}.top2{grid-template-columns:auto minmax(0,1fr);gap:16px}.env{width:clamp(118px,12.4vw,160px)}.evo .top2{align-items:center}
+}
+.trio{display:grid;gap:28px 56px;margin-top:36px;grid-template-columns:minmax(0,1fr)}.trio p{margin-top:8px;max-width:30em;color:#33454d}
+@media(min-width:800px){.trio{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section id="inherit" class="topic">
+  <div class="in"><h2>What's the impact of orogenic inheritance in rifting?&nbsp;</h2>
+  <div class="evo">
+    <p class="how"><span class="hi">Large influence</span><span>Small influence</span></p>
+    <div class="top2"><svg class="env" viewBox="-6 -62 590 672" role="img" aria-label="Strength with depth. Structural inheritance lowers cohesive and frictional strength locally."><path class="g" d="M8 10 180 75Q192 83 180 88C130 95 90 102 65 115C40 130 25 155 16 193L420 191Q450 193 502 215Q510 221 498 224C350 236 200 262 98 293L98 303 360 306 358 309C260 318 180 338 113 376C60 410 30 480 16 600H8Z"></path><path class="l" d="M22 12 515 400"></path><path class="d" d="M8 10 125 95C80 103 50 113 32 135C20 155 16 175 16 191L25 195H250L302 237C230 250 160 270 102 290L105 298 330 303C250 315 170 335 90 370C40 405 25 485 18 600"></path><path class="ax" d="M8 600V10H574M101 10v14M194 10v14M288 10v14M381 10v14M474 10v14M8 196h14M8 310h14"></path><text x="8" y="-20">Stress (MPa)</text></svg><div><h3>Structural inheritance</h3><p>Local loss of cohesive and frictional strength</p></div></div>
+    <div class="top2"><svg class="env" viewBox="-6 -62 590 672" role="img" aria-label="Strength with depth. Heating lowers strength across the region."><path class="g" d="M8 10 180 75Q192 83 180 88C130 95 90 102 65 115C40 130 25 155 16 193L420 191Q450 193 502 215Q510 221 498 224C350 236 200 262 98 293L98 303 360 306 358 309C260 318 180 338 113 376C60 410 30 480 16 600H8Z"></path><path class="d" d="M40 10 108 47C70 57 40 65 25 90C13 115 12 155 12 193L380 199 385 205C280 220 130 265 45 297L180 301C130 325 90 350 55 375C30 415 18 505 14 600"></path><path class="ax" d="M8 600V10H574M101 10v14M194 10v14M288 10v14M381 10v14M474 10v14M8 196h14M8 310h14"></path><text x="8" y="-20">Stress (MPa)</text></svg><div><h3>Thermal inheritance</h3><p>Regional loss of strength due to heating</p></div></div>
+    <div class="stage"><h3>Extension starts in a mature orogen</h3><figure><img src="images/stage-1.webp" width="1228" height="294" alt="Block diagram of a mature orogen as extension starts: thrust faults, a hot layer below the upper crust, and a lower-crustal root."><svg viewBox="0 0 1228 294" aria-hidden="true"><text x="612" y="72" text-anchor="middle" class="k">GPE gradient</text><path d="M400 226 440 178"></path><text x="400" y="254" text-anchor="end">Thermal inheritance</text><path d="M890 226 882 146"></path><text x="770" y="254" text-anchor="start">Structural inheritance</text><path d="M600 281 640 272"></path><text x="590" y="288" text-anchor="end">Compositional inheritance</text><path class="ar" d="M78 222H30m13 -10 -13 10 13 10M1150 222h48m-13 -10 13 10 -13 10"></path></svg></figure></div>
+    <div class="inf"><b>Structural</b><ul><li class="hi">Rift initiation force</li></ul></div>
+    <div class="inf"><b>Thermal</b><ul><li>Rift initiation force</li></ul></div>
+    <div class="stage"><h3>The mountains collapse and rifting starts</h3><figure><img src="images/stage-2.webp" width="1228" height="306" alt="Block diagram of the collapsed orogen: thrust faults are reactivated and a thin decoupling layer lies on both sides of the root."><svg viewBox="0 0 1228 306" aria-hidden="true"><path d="M440 232 455 150"></path><text x="500" y="262" text-anchor="end">Reactivated thrust faults</text><path d="M840 232 850 170"></path><text x="800" y="262" text-anchor="start">Decoupling layer</text><path class="ar" d="M78 226H30m13 -10 -13 10 13 10M1150 226h48m-13 -10 13 10 -13 10"></path></svg></figure></div>
+    <div class="inf"><b>Structural</b><ul><li class="hi">Margin width</li><li>Breakup timing</li><li>Number of basins</li></ul></div>
+    <div class="inf"><b>Thermal</b><ul><li>Margin width</li><li>Number of basins</li></ul></div>
+    <div class="stage"><h3>Rifted margins form and the continent breaks up</h3><figure><img src="images/stage-3.webp" width="1228" height="300" alt="Block diagram of rifted margins at breakup: thinned crust, sediment basins, a new sea, and asthenosphere rising to shallow depth."><svg viewBox="0 0 1228 300" aria-hidden="true"><text x="640" y="238" text-anchor="middle" class="k">Asthenosphere</text><path class="ar" d="M78 232H30m13 -10 -13 10 13 10M1150 232h48m-13 -10 13 10 -13 10"></path></svg></figure></div>
+    <div class="inf"><b>Structural</b><ul><li class="hi">Breakup location</li><li>Margin symmetry</li></ul></div>
+    <div class="inf"><b>Thermal</b><ul><li class="hi">Breakup timing</li><li class="hi">Margin symmetry</li><li>Breakup location</li></ul></div>
+  </div>
+  <div class="trio">
+    <div><h3>Structural</h3><p>Structural inheritance, characterized by localized loss of cohesive and frictional strength, predominantly controls the required rift initiation forces, margin width and breakup location.</p></div>
+    <div><h3>Thermal&nbsp;</h3><p>Thermal inheritance governs crust-mantle coupling, significantly influencing rift migration, breakup timing, and margin symmetry.</p></div>
+    <div><h3><br></h3><p><b>Models with orogenic inheritance require lower external forces for rift initiation, exhibit delayed continental breakup, and form wider rifted margins than models with homogeneous initial conditions.&nbsp;</b></p></div>
+  </div>
+  <p class="more"><a href="https://doi.org/10.1029/2025TC009156">Read the paper in Tectonics, 2026</a></p></div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<style>
+/* cooling animation (cooling.js) */
+#research figure{margin-inline:0;margin-bottom:0}
+.topic h2+#cooling{margin-top:-8px}#cooling+.txt{margin-top:8px}.cool .paper{overflow:visible}#research .cool .ages{margin-top:28px}
+#research .cool .pair{display:grid;grid-template-columns:minmax(0,1fr)}.cool svg{display:block;width:100%;height:auto}
+.cool svg text{font:600 25px Archivo,sans-serif;fill:#fff;paint-order:stroke;stroke:#0a151b;stroke-width:4px;stroke-linejoin:round}.cool svg .q{font-weight:500;fill:#e4dbcb}.cool .paper text{fill:#43555d;stroke:none}
+#research .cool .ages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#research .cool .ages div{border-top:4px solid var(--a);padding-top:10px;opacity:.55;transition:opacity .3s}#research .cool .ages .on{opacity:1}
+.cool .ages span{display:block;font-size:15px;line-height:1.25}.cool .ages b{display:block;font-size:clamp(20px,3vw,40px);line-height:1.1;font-weight:800;font-stretch:78%;font-variant-numeric:tabular-nums;margin-top:4px}
+#research .cool .run{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;margin-top:20px}#research .cool .pick{display:flex;gap:8px}
+.cool button{font:600 15px Archivo,sans-serif;color:inherit;background:none;border:1px solid #6d8087;border-radius:99px;min-height:44px;padding:0 18px;cursor:pointer}.cool button[aria-pressed=true]{background:var(--ink);color:var(--crust);border-color:var(--ink)}
+.cool input{appearance:none;-webkit-appearance:none;flex:1 1 180px;height:44px;margin:0;background:none;cursor:ew-resize}
+.cool input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--ember) var(--p,0%),#b1babb var(--p,0%))}.cool input::-moz-range-track{height:2px;background:#b1babb}.cool input::-moz-range-progress{height:2px;background:var(--ember)}
+.cool input::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:var(--ember)}.cool input::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:var(--ember)}
+#research .cool .run p{flex:1 1 100%;margin:4px 0 0;max-width:none;min-height:1.5em;font-size:clamp(18px,1.8vw,23px);font-weight:600}
+@media(min-width:760px){#research .cool .pair{grid-template-columns:repeat(2,minmax(0,1fr))}.cool svg text{font-size:17px}}
+#research figure.secs{display:grid;grid-template-columns:minmax(0,1fr);gap:36px clamp(20px,2.4vw,36px)}
+.sec h4{font-size:18px;line-height:1.3;font-weight:700;margin:0}
+.pic{display:block;position:relative;padding-top:12.05%}.secs img{display:block;width:100%;height:auto}
+.secs text{font-size:29px}.secs .sk{stroke:#0a151b}.secs .er{fill:#b4c3c6;fill-opacity:.6;stroke:#6d8087;stroke-width:1.5;stroke-dasharray:6 5}.secs .cl{fill:#8fa3a8;stroke:none}.secs .rn{stroke:#6d8087;stroke-width:2}
+.secs .ar{stroke:#8fd0e6;stroke-width:5}.secs .ar.in{stroke:var(--ember)}.secs .oc{stroke:#3aa0c4;stroke-width:12}
+@media(min-width:900px){#research figure.secs{grid-template-columns:repeat(3,minmax(0,1fr))}#research .sec{display:grid;grid-template-rows:1fr auto}}
+</style>
+<section id="research" aria-label="Research">
+  <article class="topic"><div class="in">
+  <h2>The mechanism of exhumed lower crust at rifted margins worldwide</h2>
+  <figure class="secs" tabindex="0" aria-label="Orogenic inheritance model">
+    <div class="sec"><h4>Shortening and erosion</h4><span class="pic"><img src="images/grl-1.webp" width="748" height="253" alt="Section of thickening crust: thrust faults, erosion at the surface and a mylonite zone at the base of the upper crust."><svg viewBox="0 0 748 343" aria-hidden="true"><path class="er" d="M239 113 239 109 244 109 249 109 254 108 259 106 264 106 269 107 274 106 279 106 284 106 289 106 294 106 299 106 304 106 309 106 314 106 319 106 324 105 329 105 334 104 339 103 344 105 349 106 354 107 359 107 364 108 369 109 374 108 379 108 384 108 389 107 394 106 399 104 404 104 409 103 414 103 419 103 424 103 429 102 434 102 439 103 444 103 449 104 454 104 459 104 464 104 469 103 474 105 479 109 484 109 489 109 489 113Z"></path><g transform="translate(290 62)"><path class="cl" d="M-26 8a10 10 0 0 1 3-19 14 14 0 0 1 26-5 12 12 0 0 1 19 7 9 9 0 0 1 2 17Z"></path><path class="rn" d="M-17 14l-5 11M-5 14l-5 11M7 14l-5 11M19 14l-5 11"></path></g><g transform="translate(372 56)"><path class="cl" d="M-26 8a10 10 0 0 1 3-19 14 14 0 0 1 26-5 12 12 0 0 1 19 7 9 9 0 0 1 2 17Z"></path><path class="rn" d="M-17 14l-5 11M-5 14l-5 11M7 14l-5 11M19 14l-5 11"></path></g><g transform="translate(452 62)"><path class="cl" d="M-26 8a10 10 0 0 1 3-19 14 14 0 0 1 26-5 12 12 0 0 1 19 7 9 9 0 0 1 2 17Z"></path><path class="rn" d="M-17 14l-5 11M-5 14l-5 11M7 14l-5 11M19 14l-5 11"></path></g><text x="506" y="92" text-anchor="start" class="k">Erosion</text><text x="500" y="156" text-anchor="start" class="k">Thrust faulting</text><path d="M240 262 262 192"></path><text x="240" y="288" text-anchor="middle">Mylonite</text><path class="ar in" d="M10 248h50m-14 -11 14 11 -14 11M735 248h-50m14 -11 -14 11 14 11"></path></svg></span></div>
+    <div class="sec"><h4>A mountain belt with a lower-crustal root</h4><span class="pic"><img src="images/grl-2.webp" width="746" height="245" alt="Section of an orogen: thrust faults on both sides and lower crust that reaches down into the mantle and rises at the centre."><svg viewBox="0 0 746 335" aria-hidden="true"><path class="er" d="M66 109 66 105 71 105 76 96 81 91 86 90 91 91 96 92 101 94 106 95 111 97 116 97 121 97 126 97 131 98 136 99 141 101 146 102 151 104 156 98 161 92 166 91 171 93 176 94 181 95 186 97 191 98 196 98 201 99 206 100 211 101 216 102 221 101 226 94 231 85 236 84 241 85 246 86 251 89 256 90 261 94 266 96 271 98 276 90 281 83 286 81 291 82 296 84 301 86 306 89 311 92 316 95 321 98 326 99 331 89 336 90 341 91 346 92 351 94 356 94 361 94 366 93 371 93 376 92 381 98 386 96 391 93 396 91 401 90 406 90 411 91 416 94 421 96 426 94 431 93 436 94 441 96 446 95 451 92 456 90 461 87 466 84 471 82 476 80 481 80 486 83 491 94 496 91 501 88 506 85 511 84 516 83 521 84 526 90 531 100 536 98 541 96 546 94 551 91 556 90 561 88 566 86 571 84 576 82 581 81 586 81 591 86 596 97 601 93 606 93 611 94 616 95 621 95 626 94 631 93 636 92 641 91 646 90 651 89 656 87 661 87 666 99 671 104 676 102 681 102 686 101 691 100 696 99 701 98 706 96 711 95 716 95 721 98 726 105 731 105 736 105 741 105 741 109Z"></path><g transform="translate(210 48)"><path class="cl" d="M-26 8a10 10 0 0 1 3-19 14 14 0 0 1 26-5 12 12 0 0 1 19 7 9 9 0 0 1 2 17Z"></path><path class="rn" d="M-17 14l-5 11M-5 14l-5 11M7 14l-5 11M19 14l-5 11"></path></g><g transform="translate(560 48)"><path class="cl" d="M-26 8a10 10 0 0 1 3-19 14 14 0 0 1 26-5 12 12 0 0 1 19 7 9 9 0 0 1 2 17Z"></path><path class="rn" d="M-17 14l-5 11M-5 14l-5 11M7 14l-5 11M19 14l-5 11"></path></g><text x="385" y="52" text-anchor="middle" class="k">Orogen</text><text x="660" y="70" text-anchor="middle" class="k">Erosion</text><text x="330" y="262" text-anchor="end">Isostatic uplift</text><text x="330" y="292" text-anchor="end">of lower crust</text><path d="M336 262 382 236 392 190"></path><path class="ar in" d="M10 248h50m-14 -11 14 11 -14 11M735 248h-50m14 -11 -14 11 14 11"></path></svg></span></div>
+    <div class="sec"><h4>Rifting along the inherited faults</h4><span class="pic"><img src="images/grl-3.webp" width="745" height="251" alt="Section of rifted margins: thrust faults are reactivated, basins fill, and lower crust is exhumed along a detachment above the uplifted footwall."><svg viewBox="0 0 745 341" aria-hidden="true"><text x="20" y="62" text-anchor="start" class="k">Reactivated</text><text x="20" y="92" text-anchor="start" class="k">thrust faults</text><path class="sk" d="M130 104 150 136"></path><path class="oc" d="M398 112H530"></path><text x="464" y="96" text-anchor="middle" class="k">Future ocean</text><text x="735" y="62" text-anchor="end" class="k">Exhumed</text><text x="735" y="92" text-anchor="end" class="k">lower crust</text><path class="sk" d="M600 96 522 152"></path><text x="362" y="262" text-anchor="middle" class="k">Footwall uplift</text><path class="ar" d="M60 248h-50m14 -11 -14 11 14 11M685 248h50m-14 -11 14 11 -14 11"></path></svg></span></div>
+  </figure>
+  <p class="txt">The erosion of mountain belts thins the upper crust, reducing the upper-to-lower crustal ratio prior to rifting. This process facilitates the exhumation of lower crustal material during extension, exposing them at the Earth's surface along the footwall of normal faults.</p>
+  <p class="more"><a href="https://doi.org/10.1029/2024GL113543">Read the paper in GRL, 2025</a></p>
+  </div></article>
+  <article class="topic"><div class="in">
+  <h2>Minerals keep time as rocks rise</h2>
+  <figure id="cooling"></figure>
+  <p class="txt">Low-temperature thermochronology provides insights into the cooling and exhumation histories of rocks, helping constrain the timing and magnitude of tectonic uplift. I develop workflows to integrate thermochronological data from EarthBank with geodynamic models, with a current focus on the evolution of rifted margins.</p>
+  </div></article>
+</section>
+
+<!-- ============ PAPERS ============ -->
+<style>
+#papers{padding-block:clamp(56px,8vw,112px)}
+#papers ol{margin-top:36px;border-top:3px solid var(--ink)}
+#papers li{display:grid;gap:4px 40px;padding:20px 0;border-bottom:1px solid #b9bec1;grid-template-columns:minmax(0,1fr)}
+#papers .t{font-size:clamp(20px,2vw,25px);line-height:1.22;font-weight:650;font-stretch:90%;text-wrap:pretty}
+#papers p{font-size:16px;color:#454b50}#papers p b{color:var(--ink)}
+#papers .j{font-weight:600;color:var(--rust)}
+@media(min-width:900px){#papers li{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+</style>
+<section id="papers"><div class="in">
+  <h2>Publications</h2>
+  <ol>
+    <li><span class="t">Coevolution of duplexing and crustal flow during Himalayan growth</span><p><span class="j">In review, 2026</span><br>Yuan, X., Brune, S., Braun, J., Pons, M., <b>Li, K.</b>, et al.</p></li>
+    <li><a class="t" href="https://doi.org/10.1029/2025TC009156">The impact of orogenic inheritance on rifted margin formation</a><p><span class="j">Tectonics, 2026</span><br><b>Li, K.</b>, Brune, S., Erdős, Z., Pons, M., Glerum, A. 45(2), e2025TC009156</p></li>
+    <li><a class="t" href="https://doi.org/10.1029/2024GL113543">Pre-rift orogenic erosion facilitates the exhumation of lower crust at rifted margins</a><p><span class="j">Geophysical Research Letters, 2025</span><br><b>Li, K.</b>, Brune, S., Erdős, Z., Yuan, X., Glerum, A., Berndt, C., Haas, P.</p></li>
+    <li><a class="t" href="https://doi.org/10.1029/2024JB029006">From orogeny to rifting: the role of inherited structures during the formation of the South China Sea</a><p><span class="j">JGR: Solid Earth, 2024</span><br><b>Li, K.</b>, Brune, S., Erdős, Z., Neuharth, D., Mohn, G., Glerum, A. 129(12), e2024JB029006</p></li>
+    <li><a class="t" href="https://doi.org/10.1038/s41467-024-54690-4">Coordination between deformation, precipitation, and erosion during orogenic growth</a><p><span class="j">Nature Communications, 2024</span><br>Yuan, X., Li, Y., Brune, S., <b>Li, K.</b>, Pons, M., Wolf, S. G. 15, 10362</p></li>
+    <li><a class="t" href="https://doi.org/10.1016/j.marpetgeo.2020.104711">Anomalous lower crustal structure and origin of magmatism in the southeastern margin of the South China Sea</a><p><span class="j">Marine and Petroleum Geology, 2020</span><br>Peng, X., Li, C.-F., Shen, C., <b>Li, K.</b>, Zhao, Z., Xie, X. 122, 104711</p></li>
+    <li><span class="t">Origin of the high-velocity lower crustal layer in the southwestern Nansha area</span><p><span class="j">Earth Science, 2019</span><br><b>Li, K.</b>, Shen, C., Xie, X., Zhao, Z., Peng, X., Zhou, Y. 44(3), 810–821</p></li>
+  </ol>
+</div></section>
+
+<!-- ============ CAREER ============ -->
+<style>
+#column{padding-bottom:clamp(72px,9vw,128px)}
+#column .part{display:grid;grid-template-columns:minmax(0,1fr);gap:24px 56px;padding-block:clamp(28px,3.4vw,44px);border-top:1px solid #b9bec1}
+#column h2+.part{margin-top:36px;border-top:3px solid var(--ink)}
+#column li,#column p{font-size:16px;line-height:1.5}#column p{color:#454b50}#column p b{color:var(--ink)}
+#column .job>li{padding-bottom:28px}#column .job>li:last-child{padding-bottom:0}
+#column h4{margin:0;font-size:clamp(20px,2vw,25px);line-height:1.22;font-weight:650;font-stretch:90%}
+#column .when{margin-top:4px;font-weight:600;color:var(--rust)}
+#column .job ul,#column .job .txt{margin-top:12px;max-width:44em}
+#column .job ul{list-style:disc;padding-left:1.15em}#column .job ul li{margin-top:4px;padding-left:4px}#column .job ul li::marker{color:var(--ember)}
+#column .links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:12px}#column .links a{color:var(--ink);font-weight:600}
+#column .two{display:grid;grid-template-columns:minmax(0,1fr);gap:40px 48px}
+#column .two h4{margin-bottom:16px}
+#column .rec{display:grid;gap:22px}#column .rec>li{display:grid;grid-template-columns:3.4em minmax(0,1fr)}
+#column .yr{font-weight:600;color:var(--rust)}#column .rec div>b{display:block;line-height:1.35;font-weight:650;text-wrap:pretty;margin-bottom:4px}#column .rec p{font-size:15px}
+@media(min-width:900px){#column .part{grid-template-columns:minmax(0,1fr) minmax(0,3.6fr)}#column .two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bed{position:relative;background:var(--c);color:var(--f,#fff)}
+.bed>svg{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:22px;fill:var(--c);display:block}
+</style>
+<section id="column"><div class="in">
+  <h2>Bio</h2>
+  <div class="part"><h3>Career</h3><ul class="job">
+    <li><h4>Postdoctoral Research Associate, University of Sydney</h4><p class="when">Since 2026</p>
+      <p class="txt">School of Geosciences, Madsen Building<br><a href="mailto:k.li@sydney.edu.au">k.li@sydney.edu.au</a></p>
+      <p class="links"><a href="https://profiles.sydney.edu.au/k.li">University of Sydney profile</a><a href="https://www.questlab.au/">Quantitative Earth Systems (QuESt) Lab</a></p></li>
+    <li><h4>Postdoctoral researcher, GFZ Potsdam</h4></li>
+  </ul></div>
+  <div class="part"><h3>Education</h3><ul class="job">
+    <li><h4>PhD student, Freie Universität Berlin and GFZ Potsdam</h4><ul>
+      <li>Software development and maintenance of the coupling of ASPECT and FastScape</li>
+      <li>Numerical modelling of the role of inherited structures during the formation of the South China Sea</li>
+      <li>Numerical modelling of the mechanism of exhumed lower crust at rifted margins worldwide</li></ul>
+      <p class="links"><a href="https://doi.org/10.17169/refubium-47184">PhD thesis: Impact of Orogenic Inheritance on Rifted Margin Formation</a></p></li>
+    <li><h4>Master student, China University of Geosciences</h4><ul>
+      <li>Joint inversion of the crustal structure of rifted margins with gravity and seismic data, based on Oasis Montaj</li>
+      <li>Modelling of the lithospheric structure of rifted margins, based on LitMod2D</li></ul></li>
+  </ul></div>
+  <div class="part"><h3>Awards</h3><ul class="job">
+    <li><h4>Outstanding Student Poster</h4><p class="when">2024</p><p class="txt">Ada Lovelace Workshop on geodynamics, Sète, France</p></li>
+  </ul></div>
+  <div class="part"><h3>Talks and posters</h3><div class="two">
+    <div><h4>Talks</h4><ul class="rec">
+      <li><b class="yr">2026</b><div><b>Spatio-temporal exhumation along the southern Red Sea margins: insights from thermochronology and coupled tectonic–surface process modelling</b><p><b>Li, K.</b>, Boone, S., Brune, S., Pons, M.</p><p>East African Rift (and TARGET ICDP) Workshop, University of Sydney</p></div></li>
+      <li><b class="yr">2025</b><div><b>Pre-rift orogenic erosion facilitates lower crustal exhumation and influences thermochronometric signatures at rifted margins</b><p><b>Li, K.</b>, Brune, S., Erdős, Z., Glerum, A.</p><p>University of Potsdam</p></div></li>
+      <li><b class="yr">2024</b><div><b>Inherited structures and their impact on rift evolution: a numerical study of the South China Sea</b><p><b>Li, K.</b>, Brune, S., Erdős, Z., Glerum, A.</p><p>ASPECT User Meeting, online</p></div></li>
+      <li><b class="yr">2023</b><div><b>Inherited structures and their impact on rift evolution: a numerical study of the South China Sea</b><p><b>Li, K.</b>, Brune, S., Erdős, Z., Glerum, A.</p><p>GeoBerlin, Berlin, Germany</p></div></li>
+    </ul></div>
+    <div><h4>Posters</h4><ul class="rec">
+      <li><b class="yr">2024</b><div><b>Quantifying the influence of orogenic inheritance on rifted margin formation through Wilson cycle modelling</b><p><b>Li, K.</b>, Brune, S., Erdős, Z., Pons, M., Glerum, A.</p><p>Ada Lovelace Workshop on geodynamics, Sète, France</p></div></li>
+      <li><b class="yr">2024</b><div><b>Numerical modelling of the Wilson Cycle: effects of orogenic inheritance on the formation of rifted continental margins</b><p><b>Li, K.</b>, Brune, S., Erdős, Z., Glerum, A.</p><p>EGU General Assembly, Vienna, Austria</p></div></li>
+      <li><b class="yr">2022</b><div><b>From orogeny to rifting: the role of inherited structures during the formation of the South China Sea</b><p><b>Li, K.</b>, Brune, S., Neuharth, D., Mohn, G., Glerum, A.</p><p>Ada Lovelace Workshop on geodynamics, Hévíz, Hungary</p></div></li>
+    </ul></div>
+  </div></div>
+</div></section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+#contact .in{padding-block:clamp(64px,8vw,112px) 28px}
+#contact .ask{display:grid;grid-template-columns:minmax(0,1fr);gap:40px 80px}
+#contact h2{font-size:clamp(26px,3vw,40px);line-height:1.15;font-stretch:88%;letter-spacing:-.005em;max-width:17em;text-wrap:balance}
+#contact .ask p{color:#c9d3d4}#contact .lead2{margin-top:18px;font-size:clamp(17px,1.4vw,19px);max-width:30em}
+#contact .ways{display:grid;gap:22px;align-content:start}
+#contact .ways>div{border-top:1px solid #34474f;padding-top:14px}
+#contact .ways h3{font-size:15px;font-weight:500;font-stretch:100%;color:#93a5aa;margin-bottom:4px}
+#contact .mail{font-size:19px;font-weight:600;color:#fff;text-decoration-color:var(--ember);text-decoration-thickness:2px}
+#contact .ways p a{color:#fff;margin-right:22px;display:inline-block}
+#contact footer{margin-top:clamp(56px,7vw,96px);font-size:14px;color:#93a5aa}
+@media(min-width:900px){#contact .ask{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+</style>
+<section id="contact" class="bed" style="--c:var(--deep);--f:var(--crust)"><div class="in">
+  <div class="ask">
+    <div><h2>Interested in geodynamics, rifting, surface processes or thermochronology?</h2>
+      <p class="lead2">Let’s connect and explore opportunities for collaboration!</p></div>
+    <div class="ways">
+      <div><h3>Email</h3><a class="mail" href="mailto:k.li@sydney.edu.au">k.li@sydney.edu.au</a></div>
+      <div><h3>Address</h3><p>School of Geosciences, Madsen Building<br>The University of Sydney, Australia</p></div>
+      <div><h3>Profiles</h3><p><a href="https://scholar.google.com/citations?user=Fmo5AlAAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0009-0004-7490-1394">ORCID</a><a href="https://www.linkedin.com/in/kai-li-399309215/">LinkedIn</a></p></div>
     </div>
-     <!-- Education Section -->
-    <div class="education">
-        <p>-2021-2025: Ph.D. in Geodynamics, GFZ | Free University of Berlin</p>
-        <p>-2016-2019: M.Sc. in Earth Sciences, China University of Geosciences</p>
-        <p>-2012-2016: B.Sc. in Geology, Shandong University of Science and Technology</p>
-    </div> 
-    <footer>
-        <p>&copy; 2024 Kai Li. All Rights Reserved.</p>
-    </footer>
-</body>
-</html>
+  </div>
+  <footer>© 2026 Kai Li. The cooling animation is schematic.</footer>
+</div></section>
 
+<script>
+{
+  const $=i=>document.getElementById(i),v=$('mv'),t=$('t'),cap=$('cap'),age=$('age'),h1=document.querySelector('h1');
+  const btn=[...document.querySelectorAll('#stg button')],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const FPS=20;                                  // two frames per model step (0.5 Myr); the odd ones are in-betweens for smooth play
+  let T=29.5,stage=-1,play=0,touched=location.hash==='#edit',want=null;
+  const seek=()=>{if(want===null||v.seeking||v.readyState<1)return;const x=want;want=null;v.currentTime=x};
+  v.addEventListener('seeked',seek);v.addEventListener('loadeddata',()=>{show(T)});
+  const show=(x,fine)=>{
+    T=Math.min(75,Math.max(0,fine?Math.round(x*4)/4:Math.round(x*2)/2));t.value=T;t.style.setProperty('--p',T/.75+'%');
+    age.textContent=Math.round(T)+' Myr';t.setAttribute('aria-valuetext',T+' million years');
+    h1.style.fontStretch=(T<30?100-38*T/30:62+63*(T-30)/45).toFixed(1)+'%';   // the headline is squeezed and stretched with the model
+    const i=T<1?0:T<30?1:T<68?2:3;
+    if(i!==stage){stage=i;cap.textContent=btn[i].dataset.cap;cap.hidden=!btn.some(b=>b.dataset.cap);btn.forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
+    want=(T*4+.5)/FPS;seek();
+  };
+  const stop=()=>{play=0;touched=true};
+  const run=(to,ms)=>{const from=T,id=play=Math.random();let s;const f=n=>{if(play!==id)return;s??=n;const k=Math.min(1,(n-s)/ms);show(from+(to-from)*k,k<1);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+  t.addEventListener('input',()=>{stop();show(+t.value)});
+  btn.forEach(b=>b.addEventListener('click',()=>{stop();const x=+b.dataset.t;calm?show(x):run(x,400+Math.abs(x-T)*70)}));
+  let x0=null,t0=0;
+  v.addEventListener('pointerdown',e=>{x0=e.clientX;t0=T;stop();v.setPointerCapture(e.pointerId)});
+  v.addEventListener('pointermove',e=>{if(x0!==null)show(t0+(e.clientX-x0)/v.clientWidth*90)});
+  for(const k of ['pointerup','pointercancel'])v.addEventListener(k,()=>x0=null);
+  show(29.5);
+  const intro=()=>{if(!calm&&!touched){show(0);setTimeout(()=>{if(!touched)run(75,16000)},900)}};
+  // Online, load the whole film first so that dragging stays smooth
+  if(location.protocol.startsWith('http'))fetch('model.mp4').then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{v.addEventListener('loadeddata',intro,{once:true});v.src=URL.createObjectURL(b)}).catch(intro);
+  else v.readyState>1?intro():v.addEventListener('loadeddata',intro,{once:true});
+
+  // Uneven contact above the contact section
+  const beds=()=>document.querySelectorAll('.bed').forEach((b,i)=>{
+    b.querySelector(':scope>[data-gen]')?.remove();
+    let d='M0 22',s=i*7.3;for(let x=0;x<=1200;x+=24)d+=`L${x} ${(11+5*Math.sin(x/170+s)+3*Math.sin(x/61+s*2)+1.6*Math.sin(x/23+s*3)).toFixed(1)}`;
+    b.insertAdjacentHTML('afterbegin',`<svg data-gen viewBox="0 0 1200 22" preserveAspectRatio="none" aria-hidden="true"><path d="${d}L1200 22z"/></svg>`);
+  });
+  beds();
+  // Editing works only on your own computer: open "edit.html" beside this file
+  if(location.protocol==='file:'&&location.hash==='#edit'){window.site={beds,restage:()=>{stage=-1;show(T)}};const e=document.createElement('script');e.dataset.gen='';e.src='editor/editor.js';document.body.append(e)}
+}
+</script>
+<script src="globe.js"></script>
+<script src="cooling.js"></script>
+
+
+
+
+</body></html>
